@@ -1,4 +1,60 @@
 # buildbetter
+
+The original [Start Here](https://buildbetterhq.substack.com/p/start-here) page lives on Substack.
+
+## Start Here
+
+> Six essays to read first if you’re a technical founder who wants distribution, clarity and first clients.
+
+New here? Don’t scroll the archive. For a builder interested in better distribution — these six essays are the best place to start, in this order.
+
+### 1. What distribution really is
+
+[Distribution Is Day One Problem](https://buildbetterhq.substack.com/p/distribution-is-day-one-problem) ([read on GitHub](articles/2026/distribution-is-day-one-problem.md))
+
+Distribution isn’t a growth hack you bolt on later. It’s a founding decision, made before you write line one of code.
+
+### 2. Say it clearly
+
+[Your Brand Message Is Quietly Killing Your Business](https://buildbetterhq.substack.com/p/your-brand-message-is-quietly-killing) ([read on GitHub](articles/2026/your-brand-message-is-quietly-killing.md))
+
+If people can’t repeat what you do, they can’t buy it or refer you. This one is about clarity, and you can fix it in an afternoon.
+
+### 3. Check you’re building the right thing
+
+[The One Framework That Stops You From Building the Wrong Thing](https://buildbetterhq.substack.com/p/the-one-framework-that-stops-you) ([read on GitHub](articles/2026/the-one-framework-that-stops-you.md))
+
+One page, filled out before you build. Why Lean Canvas should be the first thing you write down.
+
+### 4. Get your first clients
+
+[Cold Outreach Is Alive But - For 2026 It Has Changed](https://buildbetterhq.substack.com/p/cold-outreach-is-alive-but-for-2026)
+
+Problem first, product second. How to write to a stranger so they feel understood in forty words.
+
+### 5. Earn attention
+
+[The Dopamine Ladder: Why Nobody Watches & Reads Your Content (+ How to Fix It)](https://buildbetterhq.substack.com/p/the-dopamine-ladder-why-nobody-watches) ([read on GitHub](articles/2026/the-dopamine-ladder-why-nobody-watches.md))
+
+Why most posts get ignored, and how to hold attention long enough to be remembered.
+
+### 6. Founder habits
+
+[Make It. Fix It. Fix the Business.](https://buildbetterhq.substack.com/p/make-it-fix-it-fix-the-business)
+
+When the product works but the business doesn’t, separate the three problems before you fix the wrong one.
+
+---
+
+If you came over from Paragraph, [Welcome over from Paragraph](https://buildbetterhq.substack.com/p/welcome-over-from-paragraph) tells you what changed and what didn’t. All positive improvements.
+
+I hope this was a good start, and till next time, let’s BUILD BETTER!
+
+*Pete*
+
+---
+
+# buildbetter
 frameworks and lessons for technical founders to build better businesses
 
 # BuildBetter — Field Notes for Technical Founders
